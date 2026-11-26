@@ -6,7 +6,7 @@
   "author": "Red Center Studio <hello@redcenterstudio.com>",
   "type": "module",
   "bin": {
-    "deno-audit": "./dist/bin.js"
+    "deno-audit": "dist/bin.js"
   },
   "files": [
     "dist/bin.js",
