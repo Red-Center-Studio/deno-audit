@@ -1,0 +1,47 @@
+{
+  "name": "@redcenterstudio/deno-audit",
+  "version": "1.0.0",
+  "description": "Free local readiness scan for moving a Deno Deploy or Deno.openKv() app to Cloudflare Workers. Static scan only, nothing leaves your machine.",
+  "license": "MIT",
+  "author": "Red Center Studio <hello@redcenterstudio.com>",
+  "type": "module",
+  "bin": {
+    "deno-audit": "./dist/bin.js"
+  },
+  "files": [
+    "dist/bin.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Red-Center-Studio/deno-audit.git"
+  },
+  "homepage": "https://redcenterstudio.com/products/deno-migrator/",
+  "bugs": {
+    "url": "https://github.com/Red-Center-Studio/deno-audit/issues"
+  },
+  "keywords": [
+    "deno",
+    "deno-deploy",
+    "cloudflare-workers",
+    "migration",
+    "deno-kv",
+    "oak",
+    "hono"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "typescript": "^5.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "esbuild": "^0.28.2"
+  }
+}
